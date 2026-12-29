@@ -68,11 +68,11 @@
       "show_native": true,
       "show_open_app": true,
       "ad_units": {
-        "banner": "ca-app-pub-3940256099942544/6300978111",
-      "interstitial": "ca-app-pub-3940256099942544/1033173712",
-      "rewarded": "ca-app-pub-3940256099942544/5224354917",
-      "native": "ca-app-pub-3940256099942544/2247696110",
-      "open_app": "ca-app-pub-3940256099942544/9257395921"
+        "banner": "ca-app-pub-1117294450683756/9246350849",
+      "interstitial": "ca-app-pub-1117294450683756/3612726694",
+      "rewarded": "ca-app-pub-1117294450683756/3281554200",
+      "native": "ca-app-pub-1117294450683756/1968472536",
+      "open_app": "ca-app-pub-1117294450683756/1630734640"
       }
     },
     "com.photofusion.chhathpuja.photoframe": {
